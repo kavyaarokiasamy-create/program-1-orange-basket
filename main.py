@@ -1,4 +1,4 @@
-   class Orange:
+ class Orange:
 
     # Constructor to initialize Orange objects
     def __init__(self, color, weight):
